@@ -1,13 +1,11 @@
-# Project Plan
-
-### What Is EPICS?
+## What Is EPICS?
 
 UTDesign® EPICS is a service-learning program that allows students to work on real problems while
 addressing the needs within the local or global community. Through this program, non-profit organizations
 partner with a team of UT Dallas students to receive the technical expertise they need to solve a problem that
 greatly benefits the community. 
 
-### The Problem
+## The Problem
 
 Currently the process of adding the students to EPICS GitHub and Discord is time consuming, as everything is
 done manually. Which means that it takes a long, precious time to send all the invites to students and is also
@@ -18,7 +16,7 @@ of EPICS management process.
 Semester goals of the project are to use the data given from the teambuilder app and create an automated
 system that will send invites to current users for GitHub and Discord to free up the time for administration. 
 
-### Long-Term Goals
+## Long-Term Goals
 
 Long term goals of the project include maintaining technical support for the project. As projects become
 archived and new projects added, functionality should remain fully intact. Extra consideration should be given
