@@ -13,3 +13,9 @@ SCIPE stands for: `S`_mart_ `C`_omputer_ `I`_nterface_ _for_ `P`_rotocol_ `E`_xe
 ## How Does SCIPE Work?
 
 ## Rules For Contributors
+
+1) _**Always Always Always Comment Your Code**_ - Lack of documentation can lead to bugs that would've been easily avoided.
+2) **Don't Be Stupid** - Use common sense when pushing your code.
+3) **Don't _Ever_ Force Push To Main** - If you do this, I will hunt you down myself and make you fix everything.
+4) **All Pull Requests Must Be Reviewed By At Least _One_ Other Person** - This is to ensure the code has been properly analyzed before a a branch update.
+5) **Use Of Stale Pull Requests Is _Prohibited_** - This is to help keep pull request documentation accurate.
