@@ -4,5 +4,8 @@
 * [Quick Start](https://github.com/AlexQuigley/S.C.I.P.E/blob/main/README.md#dev-installation--setup)
 
 **Documentation**
-* [Dev Goals](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Development-Goals)
+
+* [Development Plan](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
+* [Development Goals](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Development-Goals)
+
 
