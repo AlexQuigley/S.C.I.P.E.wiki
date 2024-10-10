@@ -6,6 +6,5 @@
 **Documentation**
 
 * [Development Plan](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
-* [Development Goals](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Development-Goals)
 
 
