@@ -1,21 +1,13 @@
-Welcome to the S.C.I.P.E wiki!
-# `S.C.I.P.E.`
-### `Smart Computer Interface for Protocol Execution`
+# Home
 
-S.C.I.P.E. is a discord bot written in JavaScript for UTD's EPICS discord. This bot is being built in conjunction with the TeamBuilder web application to automate the process of adding new students to the EPICS discord. The development goals for this bot are currently:
+![UTDesign-EPICS-logo-e1581450166490](https://github.com/user-attachments/assets/0ba815b7-738b-4319-9ea3-725f6554a16b)
 
 
-#### Automated Student Assignments:  
-> Develop a fully automated system that, once students are assigned teams in the Teambuilder app, immediately adds them to the appropriate GitHub repositories and Discord channels without manual intervention.  
- 
-#### Detect Teams Changes:  
-> Ensure that any changes to teams made in the TeamBuilder app automatically update in both GitHub and Discord. Keep both platforms in sync with the current team structure.  
+1. What Is SCIPE
+2. What Is SCIPE Designed To Do?
+3. 
 
-#### Error Detection and Notification System:   
-> Create a system that detects and handles errors in the assignment process (e.g., failed API calls) and sends notifications to administrators to resolve issues.  
+# Welcome to the SCIPE "Skippy" Wiki
+### `S`mart `C`omputer `I`nterface for `P`rotocol `E`xecution
 
-#### Detect Student Error:   
-> If invitation to GitHub or Discord was send to all students, but the number of people in the GitHub or Discord doesn’t match to number of people in the team, send email to administrators and team members that some of them didn’t accept the invites.   
-
-#### Long-Term Data Storage and Analytics:   
-> Implement a system to store team and student data long-term, allowing for historical analysis of project team structures, participation, and outcomes for improving future course management. 
+SCIPE stands for: `S`_mart_ `C`_omputer_ `I`_nterface_ _for_ `P`_rotocol_ `E`_xecution_, and it is our discord bot we have written for UTD's EPICS discord server. SCIPE is being developed alongside the TeamBuilder web application which aims to automate the process of adding new students to the EPICS discord & GitHub repositories.  
