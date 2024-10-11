@@ -3,6 +3,10 @@
 * [Home](https://github.com/AlexQuigley/S.C.I.P.E/wiki)
 * [Quick Dev Setup](https://github.com/AlexQuigley/S.C.I.P.E/blob/main/README.md#dev-installation--setup)
 
+**Documentation**
+
+* [SCIPE Adv. File Structure](https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure)
+
 **Project Plan**
 
 * [Development Plan](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
@@ -13,10 +17,5 @@
 * [Project Partner](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#project-partner)
 * [Roles & Responsibilities](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#roles--responsibilities)
 * [Acceptance Criteria](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#acceptance-criteria)
-
-**SCIPE Documentation**
-
-* [SCIPE Adv. File Structure](https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure)
-
 
 
