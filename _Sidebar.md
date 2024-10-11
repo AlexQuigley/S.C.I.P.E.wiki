@@ -14,7 +14,7 @@
 
 * [**SCIPE Adv. File Structure**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure)
 
-**External Documentation**
+**Resources**
 
 * [**Discord.js Documentation**](https://discord.js.org/)
 * [**Discord.js Guide**](https://discordjs.guide/)
