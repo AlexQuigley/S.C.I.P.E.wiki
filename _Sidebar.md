@@ -1,7 +1,6 @@
 **Wiki**
 
 * [**Home**](https://github.com/AlexQuigley/S.C.I.P.E/wiki)
-* [**Quick Dev Setup**](https://github.com/AlexQuigley/S.C.I.P.E/blob/main/README.md#dev-installation--setup)
 * [**Quick Developer Setup**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup)
 
 **Project Plan**
