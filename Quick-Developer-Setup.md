@@ -1,6 +1,6 @@
 ## Dev Installation & Setup
 This is the basic installation needed to develop and run SCIPE 
-1) **Install these dependencies:** (If having issues, follow the **_Setup Tutorial_** <sup>[[1]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/_Footer/_edit#1-setup-tutorial)</sup> video)
+1) **Install these dependencies:** (If having issues, follow the **_Setup Tutorial_** <sup>[[1]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup#1-setup-tutorial)</sup> video)
 ```
 # discord.js - Discord API for JavaScript
 npm install discord.js
@@ -12,7 +12,7 @@ npm install -g nodemon
 npm install dotenv
 ```
 
-2) **Clone the [SCIPE GitHub repository](https://github.com/AlexQuigley/S.C.I.P.E.git) to your computer.** Once done, add a new file called '.env' to use for storing IDs <sup>[[2]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/_Footer/_edit#2-note-getting-the-token-and-bot_id-values-require-you-to-have-admin-access-to-a-constructed-bot-via-discord-dev-httpsdiscordcomdevelopersapplications)</sup>. Create three values as so:
+2) **Clone the [SCIPE GitHub repository](https://github.com/AlexQuigley/S.C.I.P.E.git) to your computer.** Once done, add a new file called '.env' to use for storing IDs <sup>[[2]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup#2-note-getting-the-token-and-bot_id-values-require-you-to-have-admin-access-to-a-constructed-bot-via-discord-dev)</sup>. Create three values as so:
 
 ***[NOTE]**: _If you are not planning on running SCIPE from your local machine then you can skip this step_  
 ```
@@ -42,4 +42,4 @@ BOT_ID = <Bot ID>
      }
    }
 ```
-4) Assuming everything is correct, the bot should startup when you run `nodemon` or `node src/index.js` in the terminal. <sup>[[3]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/_Footer/_edit#3-if-nodemon-is-returning-an-error-it-means-there-is-an-error-in-the-code-not-that-the-setup-is-incorrect)</sup> <sup>[[4]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/_Footer/_edit#3-if-nodemon-is-returning-an-error-it-means-there-is-an-error-in-the-code-not-that-the-setup-is-incorrect)</sup>
+4) Assuming everything is correct, the bot should startup when you run `nodemon` or `node src/index.js` in the terminal. <sup>[[3]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup#3-if-nodemon-is-returning-an-error-it-means-there-is-an-error-in-the-code-not-that-the-setup-is-incorrect)</sup> <sup>[[4]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup#4-scipe-will-output-scipe-skippy7016-is-online-to-the-terminal-when-the-bot-is-running-correctly)</sup>
