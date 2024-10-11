@@ -1,5 +1,5 @@
 ### This Footer Intended For The [**Quick Developer Setup**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup) Page
-(GitHub just doesn't want to let me have easy formatting for some reason)
+(GitHub just doesn't want to let me have easy formatting options)
 
 
 #### [1]: [**Setup Tutorial**](https://www.youtube.com/watch?v=KZ3tIGHU314)  
