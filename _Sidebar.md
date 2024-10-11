@@ -5,7 +5,7 @@
 
 **Project Plan**
 
-* [**Development Plan**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
+* [**Project Plan**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
 * [**Planned Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#planned-development)
 * [**Future Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#future-development)
 * [**Roles & Responsibilities**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#roles--responsibilities)
