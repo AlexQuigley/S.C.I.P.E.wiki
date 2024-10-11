@@ -1,3 +1,6 @@
+### This Footer Intended For The [**Quick Developer Setup**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup) Page
+(GitHub just doesn't want to let me have easy formatting for some reason)
+
 
 #### [1]: [**Setup Tutorial**](https://www.youtube.com/watch?v=KZ3tIGHU314)  
 #### [2]: NOTE: Getting the `TOKEN` and `BOT_ID` values require you to have admin access to a constructed bot via [Discord Dev](https://discord.com/developers/applications)  
