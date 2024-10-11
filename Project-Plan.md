@@ -46,6 +46,17 @@ The requirements of the project are to reduce the labor of manually processing a
 > Develop a basic prototype for tracking whether students have accepted GitHub or Discord invitations.
 
 
+## Current Timeline
+
+| Goal | Details | Week |
+| --- | --- | --- |
+| Initial Research | Review JavaScript and discord.js documentation. Research Discord bot code structures. | 1-3 |
+| Create Basic Bot | Basic implementation of bot, setting up log-on process and implementation into a Discord server. | 3-5 |
+| Build Advanced Bot | Implement handler functions, modularity, & error handling. | 5-7 |
+| Build API Functions() | Build a relational data structure for students & groups as well as the population functions for dataset. | 7-11 |
+| Integrate SCIPE Into Live System | Test New Functions And API Calls From TB API To SCIPE | 9-13 |
+| Quality Assurance/Bug Fixing | Quality Assurance Testing, Error Handling, Edge Case Testing, Bug Fixing.  | 13-17 |
+
 
 ## Future Development
 
