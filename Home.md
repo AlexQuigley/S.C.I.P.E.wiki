@@ -16,6 +16,8 @@ Once SCIPE has received the data from TeamBuilder, it will then parse this new d
 
 Once SCIPE has confirmed that all the projects are properly represented in the server, it will then go back through and start populating the server by sending out invites to the students that aren't already in the server. Once finished, it will go through the TeamBuilder data and start matching students to their groups by assigning them the role for their projects, thus allowing them access to the project specific text channel. This process runs in a loop for every new student that joins the discord, when SCIPE detects someone new has joined, it will run that username against the current dataset, if the student exists within the dataset then it will automatically give them the required role. 
 
+Detailed file structure information and code setup can be found here: [**SCIPE Adv. File Structure**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure)
+
 ## Rules For Contributors
 
 1) _**Always Always Always Comment Your Code**_ - Lack of documentation can lead to bugs that would've been easily avoided.
