@@ -109,7 +109,7 @@ The project partner and technical advisor (Taz) will get all the updates during 
 
 #### Alex Quigley, Discord Bot Developer:
 
-As the Lead Bot Developer, Alex will manage SCIPE's overall progress and development timeline. Ensuring stable code development and overseeing proper documentation of development through out the semester. Alex will coordinate team member's contributions to SCIPE's codebase through out the project's development through the GitHub repository. Maintaining strict version control to ensure stable deployment of the bot. Alex is in charge of updating Stephan and Taz on the current progress of SCIPE at weekly team meetings as well as notifying the team of any issues that come up in the development process. 
+> As the Lead Bot Developer, Alex will manage SCIPE's overall progress and development timeline. Ensuring stable code development and overseeing proper documentation of development through out the semester. Alex will coordinate team member's contributions to SCIPE's codebase through out the project's development through the GitHub repository. Maintaining strict version control to ensure stable deployment of the bot. Alex is in charge of updating Stephan and Taz on the current progress of SCIPE at weekly team meetings as well as notifying the team of any issues that come up in the development process. 
 
 #### Nandan Pabolu & Jason Shetty, Document Managers:
 
