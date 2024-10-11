@@ -6,11 +6,10 @@
 **Documentation**
 
 * [**SCIPE Adv. File Structure**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure)
-* [**Discord.js Documentation**](https://discord.js.org/)
-* [**Discord.js Guide**](https://discordjs.guide/)
-* [**Skyra - Example Discord.js Bot**](https://github.com/skyra-project/skyra)
-* [**Setup Tutorial**](https://www.youtube.com/watch?v=KZ3tIGHU314)
-* [**DATABASE Setup! Sequelize & SQLite3 Tutorial | discord.js v14 (2023)**](https://www.youtube.com/watch?v=-3DiPj6S4x8)
+* [**Discord.js Documentation** (External Link)](https://discord.js.org/)
+* [**Discord.js Guide** (External Link)](https://discordjs.guide/)
+* [**Skyra - Example Discord.js Bot** (External Link)](https://github.com/skyra-project/skyra)
+* [**Setup Tutorial** (External Link)](https://www.youtube.com/watch?v=KZ3tIGHU314)
 
 **Project Plan**
 
