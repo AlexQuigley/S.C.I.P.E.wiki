@@ -19,5 +19,5 @@
 * [**Discord.js Documentation**](https://discord.js.org/)
 * [**Discord.js Guide**](https://discordjs.guide/)
 * [**Skyra - Example Discord.js Bot**](https://github.com/skyra-project/skyra)
-* [**Setup Tutorial**](https://www.youtube.com/watch?v=KZ3tIGHU314)
+* [**Discord.js Bot Setup Tutorial**](https://www.youtube.com/watch?v=KZ3tIGHU314)
 
