@@ -13,7 +13,7 @@
 
 **Project Plan**
 
-* [**Development Plan**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
+[**Development Plan**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
 * [**The Problem**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#the-problem)
 * [**Planned Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#planned-development)
 * [**Future Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#future-development)
