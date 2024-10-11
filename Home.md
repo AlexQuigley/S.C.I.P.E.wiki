@@ -9,7 +9,7 @@
 SCIPE stands for: `S`_mart_ `C`_omputer_ `I`_nterface_ _for_ `P`_rotocol_ `E`_xecution_, and it is our discord bot we have written for UTD's EPICS discord server. SCIPE is being developed alongside the TeamBuilder web application which aims to automate the process of adding new students to the EPICS discord & GitHub repositories.  
 
 ## What Is SCIPE Designed To Do?
-
+SCIPE is one part of a 3 part system consisting of the TeamBuilder web application, the GitAutoRepo application, and SCIPE the Discord bot. All three of these are working in conjunction to facilitate the automation process. The TeamBuilder application is the core of the entire project, this application takes an excel sheet with all of the student, project, and partner data and converts it into relational data structures using a Prisma schema, and then stores it all in an SQLite database. Once the file has been converted and an admin clicks the export button, TeamBuilder will relay the new student data to SCIPE and the GitAutoRepo 
 ## How Does SCIPE Work?
 
 ## Rules For Contributors
