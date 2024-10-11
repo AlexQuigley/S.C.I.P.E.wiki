@@ -1,6 +1,7 @@
 * [**What Is EPICS?**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#what-is-epics)
 * [**The Problem**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#the-problem)
 * [**Planned Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#planned-development)
+* [**Timeline**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#current-timeline)
 * [**Future Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#future-development)
 * [**Project Management**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#project-management)
 * [**Project Partner**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#project-partner)
