@@ -122,6 +122,19 @@ The project partner and technical advisor (Taz) will get all the updates during 
 
 > As the Lead Bot Developer, Alex will manage SCIPE's overall progress and development timeline. Ensuring stable code development and overseeing proper documentation of development through out the semester. Alex will coordinate team member's contributions to SCIPE's codebase through out the project's development through the GitHub repository. Maintaining strict version control to ensure stable deployment of the bot. Alex is in charge of updating Stephan and Taz on the current progress of SCIPE at weekly team meetings as well as notifying the team of any issues that come up in the development process. 
 
+#### Santosh Anaparti, Communication Lead 1:
+
+> Team member Santosh will be communicating with the project partner to obtain and send details about the
+project current progress and timeline and receive feedback on our project's current progress to make sure we
+are meeting the deadlines set and if we can improve on any aspect. 
+
+#### Bao Nguyen, Communication Lead 2:
+
+> In addition to collaborating with Santosh to facilitate communication between the team and mentor, Bao will be
+responsible for integrating Teambuilder with its GitHub functionality. This includes, but is not limited to, adding
+new team members and mentor to existing repositories with contribute access and removing old team
+members’ access. Integration between Teambuilder and GitHub will be done through GitHub’s REST API. 
+
 #### Nandan Pabolu & Jason Shetty, Document Managers:
 
 As a Document Managers, Nandan and Jason will be in charge of: 
@@ -135,19 +148,6 @@ As a Document Managers, Nandan and Jason will be in charge of:
 * **Process Improvement:** - _Identify and implement better document management practices._
 * **Audit Preparation:** - _Prepare and provide necessary documents for audits._
 * **Archiving and Disposal:** - _Oversee proper storage of important documents and disposal of obsolete ones._
-
-#### Santosh Anaparti, Communication Lead 1:
-
-> Team member Santosh will be communicating with the project partner to obtain and send details about the
-project current progress and timeline and receive feedback on our project's current progress to make sure we
-are meeting the deadlines set and if we can improve on any aspect. 
-
-#### Bao Nguyen, Communication Lead 2:
-
-> In addition to collaborating with Santosh to facilitate communication between the team and mentor, Bao will be
-responsible for integrating Teambuilder with its GitHub functionality. This includes, but is not limited to, adding
-new team members and mentor to existing repositories with contribute access and removing old team
-members’ access. Integration between Teambuilder and GitHub will be done through GitHub’s REST API. 
 
 
 
