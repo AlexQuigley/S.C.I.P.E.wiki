@@ -14,12 +14,8 @@
 **Project Plan**
 
 * [**Development Plan**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
-* [**The Problem**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#the-problem)
 * [**Planned Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#planned-development)
 * [**Future Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#future-development)
-* [**Project Management**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#project-management)
-* [**Project Partner**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#project-partner)
 * [**Roles & Responsibilities**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#roles--responsibilities)
-* [**Acceptance Criteria**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#acceptance-criteria)
 
 
