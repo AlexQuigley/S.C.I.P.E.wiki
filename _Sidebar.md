@@ -21,4 +21,6 @@
 * [**Discord.js Guide**](https://discordjs.guide/)
 * [**Skyra - Example Discord.js Bot**](https://github.com/skyra-project/skyra)
 * [**Discord.js Bot Setup Tutorial**](https://www.youtube.com/watch?v=KZ3tIGHU314)
+* [**API's For Beginners**](https://youtu.be/WXsD0ZgxjRw?si=6XwMrH1lwo5s3cM2)
+* [**Webhooks For Beginners**](https://www.youtube.com/watch?v=41NOoEz3Tzc)
 
