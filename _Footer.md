@@ -1,6 +1,6 @@
 
 #### [1]: [**Setup Tutorial**](https://www.youtube.com/watch?v=KZ3tIGHU314)  
-#### [2]: NOTE: Getting the `TOKEN` and `BOT_ID` values require you to have admin access to a constructed bot via [Discord Dev (https://discord.com/developers/applications)  
+#### [2]: NOTE: Getting the `TOKEN` and `BOT_ID` values require you to have admin access to a constructed bot via [Discord Dev](https://discord.com/developers/applications)  
 - The `TOKEN` value is taken from [Discord Dev](https://discord.com/developers/applications). You can find it located under the `Bot` tab.   
 - The `Guild_ID` can be found by right-clicking the Discord server's name and clicking `Copy Server ID`  
 - The `Bot_ID` can be found by right clicking the bot in discord and clicking `Copy User ID`. Alternatively it can also be found in the URL of the bot on [Discord Dev](https://discord.com/developers/applications)   
