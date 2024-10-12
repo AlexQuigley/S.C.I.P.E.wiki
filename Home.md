@@ -1,4 +1,5 @@
-![UTDesign-EPICS-logo-e1581450166490](https://github.com/user-attachments/assets/0ba815b7-738b-4319-9ea3-725f6554a16b)
+
+![image](https://github.com/user-attachments/assets/414d2a94-899d-4fbd-9501-0e7cfc444da0)
 
 ### **Quick Access**
 1. [What Is SCIPE](https://github.com/AlexQuigley/S.C.I.P.E/wiki#what-is-scipe-designed-to-do)
