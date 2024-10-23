@@ -3,6 +3,7 @@
 
 ### TODO:
 - Convert SCIPE to typescript - Stephan & Bao
+  * Stepan: working on commands
 - Build relational datastructure functions() `Finished`
 - Test relational datastructures with dummy data `Finished`
 - Convert SCIPE slash command functions to API calls
