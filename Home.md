@@ -3,11 +3,11 @@
 
 ### TODO:
 - Convert SCIPE to typescript - Stephan & Bao
-- Build relational datastructure functions()
-- Test relational datastructures with dummy data
+- Build relational datastructure functions() `Finished`
+- Test relational datastructures with dummy data `Finished`
 - Convert SCIPE slash command functions to API calls
-- Draw relational datastructure diagram
-- Fix TeamBuilder Website & add DOCUMENTATION FOR THE LOVE PLEASE
+- Draw relational datastructure diagram 
+- Fix TeamBuilder Website & add DOCUMENTATION FOR THE LOVE PLEASE 
 
 ### **Quick Access**
 1. [What Is SCIPE](https://github.com/AlexQuigley/S.C.I.P.E/wiki#what-is-scipe-designed-to-do)
