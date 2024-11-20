@@ -42,4 +42,4 @@ BOT_ID = <Bot ID>
      }
    }
 ```
-4) Assuming everything is correct, the bot should startup when you run `nodemon` or `node src/index.js` in the terminal. <sup>[[3]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup#3-if-nodemon-is-returning-an-error-it-means-there-is-an-error-in-the-code-not-that-the-setup-is-incorrect)</sup> <sup>[[4]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup#4-scipe-will-output-scipe-skippy7016-is-online-to-the-terminal-when-the-bot-is-running-correctly)</sup>
+4) Assuming everything is correct, the bot should startup when you run `npm start` or `ts-node src/index.ts` in the terminal. <sup>[[3]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup#3-if-nodemon-is-returning-an-error-it-means-there-is-an-error-in-the-code-not-that-the-setup-is-incorrect)</sup> <sup>[[4]](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup#4-scipe-will-output-scipe-skippy7016-is-online-to-the-terminal-when-the-bot-is-running-correctly)</sup>
