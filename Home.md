@@ -29,8 +29,7 @@ Once the data has been imported and processed, an administrator can trigger the 
 
 
 ## How Does SCIPE Work?
-
-`This Paragraph Needs To Be Updated`
+`This Paragraph Needs To Be Updated`  
 When SCIPE receives new data from TeamBuilder, it processes the information by converting relational data from SQL tables into digital representations via objects: the Student Object, Group Object, and Partner Object. These objects allow SCIPE to interpret and act on the relationships between students and their projects. With the data organized into these objects, SCIPE can determine the appropriate actions required to structure the Discord server in line with the most up-to-date project information. SCIPE then compares the provided project data to the current Discord server configuration. If SCIPE detects a new project that does not already have an associated channel or role, it automatically creates it automatically creates new channels and roles, and removes those no longer present in the dataset.
 
 Once SCIPE has ensured that all projects are correctly represented with their respective channels and roles, it moves on to populating the server with the appropriate students. SCIPE checks for students who are not yet members of the Discord server and sends them invitations to join. After students have accepted the invite and joined the server, SCIPE assigns each student the role that corresponds to their project group. This role assignment grants students access to the appropriate project-specific text channels.
