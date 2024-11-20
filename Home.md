@@ -5,7 +5,7 @@
 - Convert SCIPE to typescript - Stephan & Bao `Finished`
 - Build relational datastructure functions() `Finished`
 - Test relational datastructures with dummy data `Finished`
-- Convert SCIPE slash command functions to API calls `In Progress (11/13/24)
+- Convert SCIPE slash command functions to API calls `In Progress (11/13/24)`
 - Fix TeamBuilder Website & add DOCUMENTATION FOR THE LOVE PLEASE 
 
 ### **Quick Access**
