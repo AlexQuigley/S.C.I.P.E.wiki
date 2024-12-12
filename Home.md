@@ -5,7 +5,7 @@
 - Convert SCIPE to typescript - Stephan & Bao `Finished`
 - Build relational datastructure functions() `Finished`
 - Test relational datastructures with dummy data `Finished`
-- Convert SCIPE slash command functions to API calls `In Progress (11/13/24)`
+- Convert SCIPE slash command functions to API calls `Finished`
 - Fix TeamBuilder Website & add DOCUMENTATION FOR THE LOVE PLEASE 
 
 ### **Quick Access**
@@ -29,14 +29,13 @@ Once the data has been imported and processed, an administrator can trigger the 
 
 
 ## How Does SCIPE Work?
-`This Paragraph Needs To Be Updated`  
-When SCIPE receives new data from TeamBuilder, it processes the information by converting relational data from SQL tables into digital representations via objects: the Student Object, Group Object, and Partner Object. These objects allow SCIPE to interpret and act on the relationships between students and their projects. With the data organized into these objects, SCIPE can determine the appropriate actions required to structure the Discord server in line with the most up-to-date project information. SCIPE then compares the provided project data to the current Discord server configuration. If SCIPE detects a new project that does not already have an associated channel or role, it automatically creates it automatically creates new channels and roles, and removes those no longer present in the dataset.
+When SCIPE receives new data from TeamBuilder, it processes the information from the Teambuilder database entry by entry, checking it against the existing status of the EPICS Discord server. During this process, SCIPE will then determine the appropriate actions required to structure the Discord server in line with the most up-to-date Teambuilder DB information. If SCIPE detects a new project that does not already have an associated channel or role, it automatically creates the new channels and roles.
 
-Once SCIPE has ensured that all projects are correctly represented with their respective channels and roles, it moves on to populating the server with the appropriate students. SCIPE checks for students who are not yet members of the Discord server and sends them invitations to join. After students have accepted the invite and joined the server, SCIPE assigns each student the role that corresponds to their project group. This role assignment grants students access to the appropriate project-specific text channels.
+Once students have accepted the invite and have joined the server, SCIPE assigns each student the role that corresponds to their project group. This role assignment grants students access to the appropriate project-specific text channels. In addition to this SCIPE will re-name the user to their proper legal name by using the discord nickname function. 
 
 This process runs continuously in the background, allowing SCIPE to dynamically manage the server as new students join. When SCIPE detects a new member, it cross-references the username with the dataset from TeamBuilder. If the student is found in the dataset, SCIPE automatically assigns the appropriate role, ensuring the student has access to the correct project channel.
 
-Detailed file structure information and code setup can be found here: [**SCIPE Adv. File Structure**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure)
+Detailed file structure information and code setup can be found here: [**SCIPE Adv. File Structure**] `This is outdated as of build 0.2.3` (https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure)
 
 
 
