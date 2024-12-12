@@ -35,7 +35,7 @@ Once students have accepted the invite and have joined the server, SCIPE assigns
 
 This process runs continuously in the background, allowing SCIPE to dynamically manage the server as new students join. When SCIPE detects a new member, it cross-references the username with the dataset from TeamBuilder. If the student is found in the dataset, SCIPE automatically assigns the appropriate role, ensuring the student has access to the correct project channel.
 
-Detailed file structure information and code setup can be found here: [**SCIPE Adv. File Structure**] `This is outdated as of build 0.2.3` (https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure)
+Detailed file structure information and code setup can be found here: [**SCIPE Adv. File Structure**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/SCIPE-Adv.-File-Structure) `This is outdated as of build 0.2.3`
 
 
 
