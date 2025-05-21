@@ -3,9 +3,9 @@
 * [**Home**](https://github.com/AlexQuigley/S.C.I.P.E/wiki)
 * [**Quick Developer Setup**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Quick-Developer-Setup)
 
-**Project Plan**
+**Design Overview**
 
-* [**Project Plan**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
+[**Project Plan**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan)
 * [**Planned Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#planned-development)
 * [**Timeline**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#current-timeline)
 * [**Future Development**](https://github.com/AlexQuigley/S.C.I.P.E/wiki/Project-Plan#future-development)
